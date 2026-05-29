@@ -1,0 +1,6 @@
+{
+  "name": "Daifugo Online",
+  "description": "オンラインで友達やAIとリアルタイムで対戦できる本格大富豪（ミリオンエア）ゲーム。8切り、革命、スート縛りなどのルールを搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
